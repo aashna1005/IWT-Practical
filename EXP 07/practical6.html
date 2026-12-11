@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validated Student Registration — Chitkara University</title>
+</head>
+<body>
+
+    <h1>Chitkara University — Student Registration</h1>
+    <p><em>Department of B.E. CSE (HTML5 Form Validation)</em></p>
+
+    <form action="#" method="post">
+        <!-- Text Field: required, minlength, maxlength, pattern -->
+        <p>
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" value="Aashna"
+                   minlength="2" maxlength="40" pattern="[A-Za-z\s]+"
+                   title="Letters and spaces only (2-40 characters)" required>
+        </p>
+
+        <!-- Roll Number: required, pattern (10 digits) -->
+        <p>
+            <label for="rollno">Roll Number:</label><br>
+            <input type="text" id="rollno" name="rollno" value="2610991005"
+                   pattern="[0-9]{10}" maxlength="10"
+                   title="Enter a 10-digit university roll number" required>
+        </p>
+
+        <!-- Email Field: type="email", required, pattern -->
+        <p>
+            <label for="email">University Email:</label><br>
+            <input type="email" id="email" name="email"
+                   value="aashna1005.becse26@chitkara.edu.in"
+                   pattern=".+@chitkara\.edu\.in"
+                   title="Must be a valid @chitkara.edu.in email address" required>
+        </p>
+
+        <!-- Password Field: required, minlength, maxlength -->
+        <p>
+            <label for="password">Create Password:</label><br>
+            <input type="password" id="password" name="password"
+                   minlength="8" maxlength="16"
+                   placeholder="8 to 16 characters" required>
+        </p>
+
+        <!-- Number Fields: min, max, required -->
+        <p>
+            <label for="semester">Semester (1–8):</label><br>
+            <input type="number" id="semester" name="semester" value="1"
+                   min="1" max="8" required>
+        </p>
+
+        <p>
+            <label for="age">Age (17–30):</label><br>
+            <input type="number" id="age" name="age" value="18"
+                   min="17" max="30" required>
+        </p>
+
+        <!-- Dropdown List: required -->
+        <p>
+            <label for="program">Program:</label><br>
+            <select id="program" name="program" required>
+                <option value="becse" selected>B.E. CSE</option>
+                <option value="beai">B.E. AI &amp; ML</option>
+                <option value="bca">BCA</option>
+            </select>
+        </p>
+
+        <!-- Radio Buttons: required -->
+        <p>
+            Study Mode:<br>
+            <input type="radio" id="dayscholar" name="mode" value="dayscholar" checked required>
+            <label for="dayscholar">Day Scholar</label>
+            <input type="radio" id="hosteller" name="mode" value="hosteller">
+            <label for="hosteller">Hosteller</label>
+        </p>
+
+        <!-- Checkboxes -->
+        <p>
+            Technical Clubs:<br>
+            <input type="checkbox" id="coding" name="clubs" value="coding" checked>
+            <label for="coding">Coding Club</label>
+            <input type="checkbox" id="webdev" name="clubs" value="webdev" checked>
+            <label for="webdev">Web Dev Society</label>
+        </p>
+
+        <!-- Text Area: minlength, maxlength -->
+        <p>
+            <label for="notes">Short Bio (10–150 characters):</label><br>
+            <textarea id="notes" name="notes" rows="3" cols="35"
+                      minlength="10" maxlength="150" required>B.E. CSE Sem 1 student at Chitkara University.</textarea>
+        </p>
+
+        <!-- Submit & Reset Buttons -->
+        <p>
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </p>
+    </form>
+
+</body>
+</html>

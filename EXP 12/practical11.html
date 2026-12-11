@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aashna | CSS Selectors, Specificity &amp; Inheritance</title>
+  <style>
+    /* 1. Element selector + Inheritance: child elements inherit font & color */
+    body {
+      font-family: system-ui, sans-serif;
+      color: #1e293b;
+      margin: 24px;
+    }
+
+    /* 2. Class selector */
+    .card {
+      border: 1px solid #cbd5e1;
+      padding: 16px;
+      border-radius: 8px;
+      max-width: 600px;
+    }
+
+    /* 3. ID selector (higher specificity than class/element) */
+    #student-card {
+      border-left: 5px solid #b91c1c;
+      background: #fffafa;
+    }
+
+    /* 4. Attribute selector */
+    a[href^="mailto:"] {
+      color: #b91c1c;
+      font-weight: 600;
+    }
+
+    /* 5. Combined selectors (descendant + class/element) */
+    #student-card .meta span {
+      font-size: 0.9rem;
+      color: #475569;
+    }
+
+    /* Specificity demo: element + class vs ID + class */
+    p.note { color: #334155; }
+    #student-card p.note { color: #991b1b; font-weight: 600; }
+  </style>
+</head>
+<body>
+
+  <main id="student-card" class="card">
+    <h1>Aashna</h1>
+    <p class="meta">
+      <span>Roll No: 2610991005</span> &bull;
+      <span>B.E. CSE (Sem 1)</span> &bull;
+      <span>Age: 18</span>
+    </p>
+    <p>Chitkara University &bull; Mentor: Dr. Aman Kumar</p>
+    <p>Subjects: Web Technologies, Operating Systems</p>
+    <p>Email: <a href="mailto:aashna1005.becse26@chitkara.edu.in">aashna1005.becse26@chitkara.edu.in</a></p>
+    <p class="note">ID + class overrides plain class specificity on this note.</p>
+  </main>
+
+</body>
+</html>

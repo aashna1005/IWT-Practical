@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aashna | Chitkara CSE Mini Project</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .brand-bar { background-color: #4338ca; }
+    .accent-text { color: #0f766e; }
+    .btn-teal {
+      background-color: #0f766e;
+      color: #ffffff;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+    .btn-teal:hover, .btn-teal:focus-visible {
+      background-color: #115e59;
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+    .project-card {
+      border-top: 4px solid #4338ca;
+      transition: box-shadow 0.25s ease;
+    }
+    .project-card:hover { box-shadow: 0 0.5rem 1rem rgba(15, 23, 42, 0.1); }
+  </style>
+</head>
+<body class="bg-light text-dark">
+
+  <nav class="navbar navbar-expand-md navbar-dark brand-bar shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#overview">CSE Mini Project</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#miniNav" aria-controls="miniNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="miniNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#overview">Overview</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stack">Stack &amp; QA</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="overview" class="container py-4">
+    <div class="row g-3">
+      <div class="col-12 col-md-6">
+        <div class="card project-card h-100 border-0 shadow-sm p-3">
+          <h1 class="h5 fw-bold accent-text">Aashna &bull; Roll: 2610991005</h1>
+          <p class="mb-1">Age: 18 &bull; B.E. CSE (Sem 1) &bull; Chitkara University</p>
+          <p class="mb-3">Mentor: Dr. Aman Kumar</p>
+          <a href="mailto:aashna1005.becse26@chitkara.edu.in" class="btn btn-teal btn-sm align-self-start">aashna1005.becse26@chitkara.edu.in</a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6" id="stack">
+        <div class="card project-card h-100 border-0 shadow-sm p-3">
+          <h2 class="h6 text-uppercase fw-bold accent-text">Integrated Modules</h2>
+          <ul class="mb-0 ps-3">
+            <li><strong>Web Technologies:</strong> HTML5, CSS3, Bootstrap 5</li>
+            <li><strong>Operating Systems:</strong> Structured lab &amp; CLI workflow</li>
+            <li><strong>QA &amp; Deploy:</strong> W3C check, responsive audit, GitHub Pages</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center text-muted small pb-4">
+    Tested &amp; ready for GitHub Pages deployment &bull; Chitkara University
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aashna | Chitkara University B.E. CSE</title>
+
+  <!-- 1. External CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- 2. Internal CSS -->
+  <style>
+    /* ID Selector */
+    #hero-banner {
+      text-align: center;
+      background-color: #b91c1c;
+      color: #ffffff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      max-width: 720px;
+      margin: 0 auto 1.5rem;
+    }
+
+    /* Descendant Selector & Typography */
+    #hero-banner h1 {
+      font-size: 2rem;
+      letter-spacing: 0.02em;
+      margin: 0 0 0.35rem;
+    }
+
+    /* Grouping & Pseudo-class Selectors */
+    .course-list li {
+      font-style: italic;
+      padding: 0.25rem 0;
+    }
+
+    #page-footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #64748b;
+      margin-top: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="hero-banner">
+    <h1>Aashna</h1>
+    <!-- 3. Inline CSS -->
+    <p style="margin: 0; font-size: 1rem; color: #fde68a; font-weight: 600;">
+      B.E. Computer Science &amp; Engineering (Sem 1) &bull; Chitkara University
+    </p>
+  </header>
+
+  <main>
+    <section class="portal-card">
+      <p class="section-tag">Student Profile</p>
+      <p>
+        <strong>Roll No:</strong> 2610991005 &bull; <strong>Age:</strong> 18<br>
+        <strong>Faculty Mentor:</strong> Dr. Aman Kumar<br>
+        <strong>Email:</strong> <a href="mailto:aashna1005.becse26@chitkara.edu.in">aashna1005.becse26@chitkara.edu.in</a>
+      </p>
+    </section>
+
+    <section class="portal-card">
+      <p class="section-tag">Semester 1 Courses</p>
+      <ul class="course-list">
+        <li>Web Technologies</li>
+        <li>Operating Systems</li>
+      </ul>
+      <!-- Inline CSS for Highlighted Note -->
+      <p style="background-color: #fef2f2; color: #991b1b; padding: 0.6rem 0.8rem; border-radius: 4px; font-size: 0.9rem; margin-bottom: 0;">
+        Status: Enrolled &amp; Active for Academic Session 2026
+      </p>
+    </section>
+  </main>
+
+  <footer id="page-footer">
+    <p>&copy; 2026 Aashna (2610991005) &bull; Chitkara University</p>
+  </footer>
+
+</body>
+</html>

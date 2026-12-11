@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chitkara Cafe &amp; CSE Catalogue | Aashna</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 16px;
+        background: #f8fafc;
+        color: #1e293b;
+      }
+      .header,
+      .grid {
+        max-width: 820px;
+        margin: 0 auto 16px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .header {
+        background: #b91c1c;
+        color: #fff;
+        padding: 14px;
+        border-radius: 6px;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .grid {
+        align-items: stretch;
+      }
+      .card {
+        flex: 1 1 230px;
+        background: #fff;
+        border: 1px solid #cbd5e1;
+        border-top: 4px solid #b91c1c;
+        border-radius: 6px;
+        padding: 14px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .price {
+        font-weight: 700;
+        color: #b91c1c;
+        margin-top: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <h1 style="margin: 0; font-size: 1.2rem">
+          Chitkara Campus Cafe &amp; CSE Resources
+        </h1>
+        <small
+          >Aashna (Roll: 2610991005, Age: 18) &bull; B.E. CSE Sem 1 &bull;
+          Mentor: Dr. Aman Kumar</small
+        >
+      </div>
+      <small>aashna1005.becse26@chitkara.edu.in</small>
+    </header>
+
+    <main class="grid">
+      <article class="card">
+        <div>
+          <h3>Cold Brew &amp; Sandwich</h3>
+          <p>Chilled coffee with toasted herb sandwich.</p>
+        </div>
+        <span class="price">&#8377;120 &bull; Cafe Menu</span>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>Masala Chai &amp; Samosa</h3>
+          <p>Ginger tea with two spiced potato samosas.</p>
+        </div>
+        <span class="price">&#8377;60 &bull; Cafe Menu</span>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>Web Technologies Notes</h3>
+          <p>HTML5, CSS3 box model, Flexbox &amp; SEO guide.</p>
+        </div>
+        <span class="price">Free &bull; CSE Lab Kit</span>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>Operating Systems Kit</h3>
+          <p>Scheduling, Linux commands &amp; deadlock notes.</p>
+        </div>
+        <span class="price">Free &bull; CSE Lab Kit</span>
+      </article>
+    </main>
+  </body>
+</html>

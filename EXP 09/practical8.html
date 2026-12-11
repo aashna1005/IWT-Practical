@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portal | Chitkara University</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>"
+    />
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 0;
+        background: #f8fafc;
+        color: #1e293b;
+      }
+      nav {
+        background: #b91c1c;
+        padding: 12px 20px;
+        display: flex;
+        gap: 16px;
+      }
+      nav a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      main {
+        max-width: 720px;
+        margin: 20px auto;
+        padding: 0 16px;
+        display: grid;
+        gap: 16px;
+      }
+      section {
+        background: #fff;
+        padding: 16px;
+        border-radius: 8px;
+        border: 1px solid #e2e8f0;
+      }
+      h2 {
+        margin: 0 0 8px;
+        color: #b91c1c;
+        font-size: 1.1rem;
+      }
+      button {
+        background: #b91c1c;
+        color: #fff;
+        border: none;
+        padding: 8px 12px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      input,
+      select,
+      textarea {
+        width: 100%;
+        padding: 8px;
+        margin: 6px 0 10px;
+        border: 1px solid #cbd5e1;
+        border-radius: 5px;
+        box-sizing: border-box;
+      }
+      .msg {
+        display: none;
+        margin-top: 8px;
+        padding: 8px;
+        border-radius: 5px;
+        background: #dcfce7;
+        color: #166534;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav aria-label="Portal Navigation">
+      <a href="#profile">Profile</a>
+      <a href="#courses">Courses</a>
+      <a href="#query">Mentor Query</a>
+    </nav>
+
+    <main>
+      <section id="profile">
+        <h2>Aashna &bull; Roll No: 2610991005</h2>
+        <p>
+          B.E. CSE (Sem 1) &bull; Age: 18 &bull; Chitkara University &bull;
+          Mentor: Dr. Aman Kumar<br />
+          aashna1005.becse26@chitkara.edu.in
+        </p>
+        <button
+          type="button"
+          onclick="showMsg('p-msg', 'Attendance: 94% (Sem 1 synced).')"
+        >
+          Check Attendance
+        </button>
+        <div id="p-msg" class="msg" role="status"></div>
+      </section>
+
+      <section id="courses">
+        <h2>Sem 1 Subjects</h2>
+        <p>Web Technologies &bull; Operating Systems</p>
+        <button
+          type="button"
+          onclick="
+            showMsg('c-msg', 'Timetable & lab schedule ready for 2610991005.')
+          "
+        >
+          View Schedule
+        </button>
+        <div id="c-msg" class="msg" role="status"></div>
+      </section>
+
+      <section id="query">
+        <h2>Query to Dr. Aman Kumar</h2>
+        <form onsubmit="sendQuery(event)">
+          <label for="sub">Subject</label>
+          <select id="sub" required>
+            <option>Web Technologies</option>
+            <option>Operating Systems</option>
+          </select>
+          <label for="txt">Message</label>
+          <textarea id="txt" rows="2" required></textarea>
+          <button type="submit">Submit</button>
+        </form>
+        <div id="q-msg" class="msg" role="status"></div>
+      </section>
+    </main>
+
+    <script>
+      function showMsg(id, text) {
+        const el = document.getElementById(id);
+        el.textContent = text;
+        el.style.display = "block";
+      }
+      function sendQuery(e) {
+        e.preventDefault();
+        showMsg(
+          "q-msg",
+          `Sent ${document.getElementById("sub").value} query to Dr. Aman Kumar.`,
+        );
+        e.target.reset();
+      }
+    </script>
+  </body>
+</html>

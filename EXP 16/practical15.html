@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aashna | Pseudo-Classes &amp; Pseudo-Elements</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #f0fdfa;
+      color: #0f172a;
+      margin: 24px;
+    }
+    .card {
+      max-width: 620px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #99f6e4;
+      border-radius: 8px;
+      padding: 20px;
+    }
+    /* Pseudo-element ::before adds a badge before the heading */
+    h1::before {
+      content: "[CSE Sem 1] ";
+      color: #0f766e;
+      font-size: 0.85em;
+    }
+    /* Pseudo-element ::after adds a trailing tag after the email */
+    .email::after {
+      content: " (Verified Student)";
+      color: #0f766e;
+      font-weight: 600;
+    }
+    /* Pseudo-classes: :first-child, :hover, :focus-visible */
+    ul li:first-child {
+      font-weight: 700;
+      color: #0f766e;
+    }
+    a {
+      color: #0f766e;
+      text-decoration: none;
+    }
+    a:hover, a:focus-visible {
+      text-decoration: underline;
+      outline: 2px solid #0d9488;
+      outline-offset: 2px;
+    }
+    button {
+      margin-top: 12px;
+      padding: 8px 14px;
+      background: #0f766e;
+      color: #ffffff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #115e59;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card">
+    <h1>Aashna</h1>
+    <p>Roll No: 2610991005 &bull; Age: 18 &bull; Chitkara University</p>
+    <p>Mentor: Dr. Aman Kumar</p>
+    <p class="email">Email: <a href="mailto:aashna1005.becse26@chitkara.edu.in">aashna1005.becse26@chitkara.edu.in</a></p>
+    <ul>
+      <li>Web Technologies</li>
+      <li>Operating Systems</li>
+    </ul>
+    <button type="button">Mark Lab Ready</button>
+  </main>
+
+</body>
+</html>

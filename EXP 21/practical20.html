@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara Tech Fest | Aashna</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f0fdfa;
+      color: #0f172a;
+      line-height: 1.5;
+    }
+    .hero {
+      background: #0f766e;
+      color: #ffffff;
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+    .hero p { margin: 0.35rem 0 0; color: #ccfbf1; font-size: 0.9rem; }
+    .container {
+      max-width: 960px;
+      margin: 1.5rem auto;
+      padding: 0 1rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #99f6e4;
+      border-top: 4px solid #0f766e;
+      border-radius: 8px;
+      padding: 1rem;
+    }
+    .card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-radius: 6px;
+      display: block;
+      margin-bottom: 0.75rem;
+    }
+    .contact-bar {
+      grid-column: 1 / -1;
+      background: #ffffff;
+      border: 1px solid #99f6e4;
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+    .contact-bar a { color: #0f766e; font-weight: 600; text-decoration: none; }
+    .contact-bar a:hover { text-decoration: underline; }
+    @media (min-width: 640px) {
+      .container { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <h1>Chitkara CSE Tech &amp; OS Fest</h1>
+    <p>Coordinator: Aashna (Roll: 2610991005, Age: 18) &bull; B.E. CSE Sem 1 &bull; Mentor: Dr. Aman Kumar</p>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <img src="https://i.pinimg.com/736x/75/45/2d/75452d331450a5b0931fbfe21a9489da.jpg" alt="Chitkara University emblem" loading="eager" decoding="async">
+      <h2>Web Technologies Sprint</h2>
+      <p>Responsive UI showcase and cross-browser performance audit session.</p>
+    </article>
+
+    <article class="card">
+      <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQ-I2jlMVWBRkStz-IaHx1Wha2Jm2skQvVsM-v0e5spAUlTXmA6YWCwJgQ2RJPJTuxowGW1RFJKAzf0U9A" alt="Responsive devices overview" loading="lazy" decoding="async">
+      <h2>Operating Systems Lab</h2>
+      <p>Linux scheduling, shell scripts, and resource tuning workshop.</p>
+    </article>
+
+    <footer class="contact-bar">
+      Event Queries &amp; Registrations: <a href="mailto:aashna1005.becse26@chitkara.edu.in">aashna1005.becse26@chitkara.edu.in</a>
+    </footer>
+  </main>
+
+</body>
+</html>

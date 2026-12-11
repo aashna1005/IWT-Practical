@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aashna | Transforms, Transitions &amp; Keyframes</title>
+  <style>
+    @keyframes floatIn {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulseBadge {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+
+    body {
+      font-family: system-ui, sans-serif;
+      background: #eef2ff;
+      color: #1e293b;
+      margin: 24px;
+    }
+    .panel {
+      max-width: 640px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      border-top: 5px solid #4338ca;
+      animation: floatIn 0.6s ease-out both;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .panel:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(67, 56, 202, 0.15);
+    }
+    .header-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .logo-wrap {
+      width: 56px;
+      height: 56px;
+      overflow: hidden;
+      border-radius: 50%;
+      border: 2px solid #4338ca;
+    }
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .panel:hover .logo-wrap img {
+      transform: scale(1.12) rotate(4deg);
+    }
+    .badge {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #4338ca;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      animation: pulseBadge 2.2s infinite ease-in-out;
+    }
+    .btn {
+      margin-top: 12px;
+      padding: 9px 16px;
+      background: #4338ca;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.25s ease, transform 0.2s ease;
+    }
+    .btn:hover {
+      background: #3730a3;
+      transform: translateY(-2px);
+    }
+    .btn:active {
+      transform: scale(0.96);
+    }
+  </style>
+</head>
+<body>
+
+  <main class="panel">
+    <div class="header-row">
+      <div class="logo-wrap">
+        <img src="https://i.pinimg.com/736x/75/45/2d/75452d331450a5b0931fbfe21a9489da.jpg" alt="Chitkara University emblem">
+      </div>
+      <div>
+        <span class="badge">B.E. CSE Sem 1</span>
+        <h1 style="margin:4px 0 0; font-size:1.3rem;">Aashna &bull; Roll: 2610991005</h1>
+      </div>
+    </div>
+
+    <p>Age: 18 &bull; Chitkara University &bull; Mentor: Dr. Aman Kumar</p>
+    <p>Subjects: Web Technologies, Operating Systems &bull; aashna1005.becse26@chitkara.edu.in</p>
+    <button type="button" class="btn">Explore Lab Modules</button>
+  </main>
+
+</body>
+</html>
